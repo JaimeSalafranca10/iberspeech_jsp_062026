@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+matplotlib
+mne
+mne-bids
+soundfile
+torch
+scikit-learn
+nltk
+ipython
+jupyter
