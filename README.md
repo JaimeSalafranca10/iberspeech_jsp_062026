@@ -17,10 +17,7 @@ This delivery keeps the original module boundaries and behavior. Architecture se
 - `adversarial_arch_search.py`: adversarial architecture search.
 - `paper_pipeline_clean.ipynb`: cleaned runner notebook with minimal markdown and no outputs.
 
-## What was reduced
-
-Removed duplicate notebooks, generated wrappers, `__init__.py`, and the consolidated `architecture_search.py`. Demo `if __name__ == "__main__"` blocks were removed from modules; callable classes/functions are preserved.
 
 ## Still needed
 
-Raw BIDS/iEEG data, audio, annotation TSVs, and external project modules used by `preprocessing.py`: `MelFilterBank.py`, `WaveGlow_functions.py`, and `config.py`. For paper submission, freeze exact package versions and record random seeds plus the final subject inclusion list.
+Raw BIDS/iEEG data, audio, annotation TSVs, and external project modules used by `preprocessing.py`: `MelFilterBank.py`, `WaveGlow_functions.py`, and `config.py`.
