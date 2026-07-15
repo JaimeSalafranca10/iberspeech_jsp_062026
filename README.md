@@ -1,4 +1,4 @@
-# Paper iEEG Word-Decoding Pipeline v2
+# Paper iEEG Word-Decoding Pipeline 
 
 This delivery keeps the original module boundaries and behavior. Architecture searches are not consolidated: `transformer_arch_search.py` and `adversarial_arch_search.py` remain separate.
 
